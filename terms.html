@@ -1,1229 +1,332 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service &amp; EULA – FlashMind | Smart Flashcard Learning App</title>
-    <meta name="description"
-        content="Official Terms of Service and End-User License Agreement (EULA) for FlashMind — Smart Flashcard Learning App by KasumiLabs. Learn about user content, Community Decks (UGC) rules, OCR scanning, local storage, and ad-supported free access.">
-    <meta name="keywords"
-        content="FlashMind, Terms of Service, EULA, Flashcards, Spaced Repetition, Community Decks, UGC Policy, KasumiLabs">
-    <meta property="og:title" content="FlashMind – Terms of Service &amp; EULA">
-    <meta property="og:description"
-        content="Comprehensive Terms of Service and End-User License Agreement for FlashMind — Smart Flashcard Learning App by KasumiLabs.">
-    <meta property="og:type" content="website">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap"
-        rel="stylesheet">
-
+    <title>Terms of Service - FlashMind</title>
     <style>
-        :root {
-            --primary: #6C5CE7;
-            --primary-dark: #5B4BCF;
-            --primary-light: #A29BFE;
-            --secondary: #00CEC9;
-            --secondary-light: #81ECEC;
-            --accent-success: #00B894;
-            --accent-warm: #F59E0B;
-            --accent-error: #FF6B6B;
-            --primary-gradient: linear-gradient(135deg, #6C5CE7 0%, #A29BFE 50%, #00CEC9 100%);
-            --accent-glow: rgba(108, 92, 231, 0.22);
-
-            --bg-page: #F8FAFC;
-            --bg-card: #FFFFFF;
-            --bg-card-subtle: #F1F5F9;
-            --text-main: #0F172A;
-            --text-secondary: #475569;
-            --text-muted: #64748B;
-            --border-color: #E2E8F0;
-            --border-hover: #CBD5E1;
-            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 4px 20px -2px rgba(15, 23, 42, 0.08);
-            --code-bg: #F1F5F9;
-        }
-
-        [data-theme="dark"] {
-            --bg-page: #0B0B14;
-            --bg-card: #131326;
-            --bg-card-subtle: #1B1B34;
-            --text-main: #F1F3F8;
-            --text-secondary: #94A3B8;
-            --text-muted: #64748B;
-            --border-color: rgba(108, 92, 231, 0.16);
-            --border-hover: rgba(108, 92, 231, 0.38);
-            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-            --shadow-md: 0 8px 28px -4px rgba(0, 0, 0, 0.5);
-            --code-bg: #1A1A32;
-        }
-
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
+            box-sizing: border-box;
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: var(--bg-page);
-            color: var(--text-main);
-            line-height: 1.7;
-            transition: background-color 0.25s ease, color 0.25s ease;
-            position: relative;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        /* Ambient background */
-        .ambient-glow {
-            position: fixed;
-            top: -160px;
-            right: -120px;
-            width: 520px;
-            height: 520px;
-            border-radius: 50%;
-            background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
-            pointer-events: none;
-            z-index: 0;
-            filter: blur(85px);
-        }
-
-        .ambient-glow-2 {
-            position: fixed;
-            bottom: -160px;
-            left: -100px;
-            width: 440px;
-            height: 440px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(0, 206, 201, 0.12) 0%, transparent 70%);
-            pointer-events: none;
-            z-index: 0;
-            filter: blur(90px);
-        }
-
-        /* Header & Navigation */
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(11, 11, 20, 0.85);
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border-bottom: 1px solid var(--border-color);
-            transition: all 0.25s ease;
-        }
-
-        [data-theme="light"] header {
-            background: rgba(248, 250, 252, 0.9);
-        }
-
-        .nav-container {
-            max-width: 1160px;
-            margin: 0 auto;
-            padding: 14px 24px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-        }
-
-        .brand-link {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .brand-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 20px;
-            box-shadow: 0 0 20px rgba(108, 92, 231, 0.35);
-            flex-shrink: 0;
-        }
-
-        .brand-info {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .brand-name {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: 1.2rem;
-            letter-spacing: -0.02em;
-            background: var(--primary-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .brand-dev {
-            font-size: 0.74rem;
-            color: var(--text-muted);
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .nav-actions {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
-
-        .nav-link {
-            font-size: 0.88rem;
-            font-weight: 600;
-            color: var(--text-secondary);
-            text-decoration: none;
-            padding: 8px 14px;
-            border-radius: 10px;
-            transition: all 0.18s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        .nav-link:hover {
-            color: var(--primary-light);
-            background: var(--bg-card-subtle);
-        }
-
-        [data-theme="light"] .nav-link:hover {
-            color: var(--primary);
-        }
-
-        .nav-link.active {
-            color: #FFFFFF;
-            background: var(--primary);
-        }
-
-        .theme-toggle {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-main);
-            transition: all 0.2s ease;
-        }
-
-        .theme-toggle:hover {
-            border-color: var(--primary);
-            color: var(--primary-light);
-            transform: scale(1.05);
-        }
-
-        /* Page Layout */
-        .page-wrapper {
-            position: relative;
-            z-index: 1;
-            max-width: 1160px;
-            margin: 0 auto;
-            padding: 40px 24px 80px;
-        }
-
-        /* Hero Banner */
-        .hero-banner {
-            text-align: center;
-            margin-bottom: 40px;
-            padding: 44px 24px 38px;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 24px;
-            box-shadow: var(--shadow-md);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero-banner::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 4px;
-            background: var(--primary-gradient);
-        }
-
-        .hero-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(108, 92, 231, 0.12);
-            color: var(--primary-light);
-            padding: 6px 14px;
-            border-radius: 30px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-            border: 1px solid rgba(108, 92, 231, 0.25);
-        }
-
-        [data-theme="light"] .hero-badge {
-            color: var(--primary);
-        }
-
-        .badge-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: var(--secondary);
-            box-shadow: 0 0 8px var(--secondary);
-        }
-
-        .hero-title {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: clamp(2rem, 4.5vw, 2.85rem);
-            font-weight: 900;
-            letter-spacing: -0.025em;
-            margin-bottom: 14px;
-            line-height: 1.18;
-        }
-
-        .hero-title span {
-            background: var(--primary-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hero-desc {
-            font-size: 1.04rem;
-            color: var(--text-secondary);
-            max-width: 760px;
-            margin: 0 auto 22px;
-        }
-
-        .meta-chips {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 14px;
-            font-size: 0.86rem;
-            color: var(--text-muted);
-        }
-
-        .meta-chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-        }
-
-        /* Quick Highlights Grid */
-        .highlights-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 18px;
-            margin-bottom: 40px;
-        }
-
-        .highlight-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f5f5;
             padding: 20px;
-            box-shadow: var(--shadow-sm);
-            transition: transform 0.2s ease, border-color 0.2s ease;
         }
 
-        .highlight-card:hover {
-            transform: translateY(-2px);
-            border-color: var(--border-hover);
-        }
-
-        .highlight-icon {
-            width: 38px;
-            height: 38px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 12px;
-            font-size: 1.15rem;
-        }
-
-        .icon-purple {
-            background: rgba(108, 92, 231, 0.14);
-            color: var(--primary-light);
-        }
-
-        .icon-teal {
-            background: rgba(0, 206, 201, 0.14);
-            color: var(--secondary);
-        }
-
-        .icon-green {
-            background: rgba(0, 184, 148, 0.14);
-            color: var(--accent-success);
-        }
-
-        .icon-amber {
-            background: rgba(245, 158, 11, 0.14);
-            color: var(--accent-warm);
-        }
-
-        .highlight-card h4 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 0.98rem;
-            font-weight: 700;
-            margin-bottom: 6px;
-            color: var(--text-main);
-        }
-
-        .highlight-card p {
-            font-size: 0.84rem;
-            color: var(--text-secondary);
-            line-height: 1.55;
-        }
-
-        /* Content Layout */
-        .layout-grid {
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 36px;
-            align-items: start;
-        }
-
-        /* Table of Contents */
-        .toc-wrapper {
-            position: sticky;
-            top: 86px;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 18px;
-            padding: 22px;
-            box-shadow: var(--shadow-sm);
-            max-height: calc(100vh - 110px);
-            overflow-y: auto;
-        }
-
-        .toc-title {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 0.76rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--text-muted);
-            margin-bottom: 14px;
-        }
-
-        .toc-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-
-        .toc-item a {
-            display: block;
-            padding: 7px 11px;
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
             border-radius: 8px;
-            font-size: 0.84rem;
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: all 0.15s ease;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
         }
 
-        .toc-item a:hover {
-            color: var(--primary-light);
-            background: var(--bg-card-subtle);
+        h1 {
+            color: #6C5CE7;
+            font-size: 2em;
+            margin-bottom: 10px;
         }
 
-        [data-theme="light"] .toc-item a:hover {
-            color: var(--primary);
+        h2 {
+            color: #6C5CE7;
+            font-size: 1.5em;
+            margin-top: 30px;
+            margin-bottom: 15px;
         }
 
-        /* Main Legal Content */
-        .legal-content {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 20px;
-            padding: 44px;
-            box-shadow: var(--shadow-md);
-        }
-
-        .legal-section {
-            padding-bottom: 36px;
-            margin-bottom: 36px;
-            border-bottom: 1px solid var(--border-color);
-            scroll-margin-top: 90px;
-        }
-
-        .legal-section:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-            margin-bottom: 0;
-        }
-
-        .legal-section h2 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1.38rem;
-            font-weight: 800;
-            letter-spacing: -0.015em;
-            color: var(--text-main);
-            margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .section-num {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 30px;
-            height: 30px;
-            background: rgba(108, 92, 231, 0.14);
-            color: var(--primary-light);
-            border-radius: 8px;
-            font-size: 0.85rem;
-            font-weight: 800;
-            flex-shrink: 0;
-        }
-
-        [data-theme="light"] .section-num {
-            color: var(--primary);
-        }
-
-        .legal-section h3 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1.05rem;
-            font-weight: 700;
-            color: var(--text-main);
-            margin: 22px 0 10px;
-        }
-
-        .legal-section p {
-            margin-bottom: 14px;
-            color: var(--text-secondary);
-            font-size: 0.96rem;
-        }
-
-        .legal-section ul,
-        .legal-section ol {
-            margin: 0 0 18px 24px;
-            color: var(--text-secondary);
-        }
-
-        .legal-section li {
+        h3 {
+            color: #333;
+            font-size: 1.1em;
+            margin-top: 18px;
             margin-bottom: 8px;
-            font-size: 0.94rem;
         }
 
-        .legal-section strong {
-            color: var(--text-main);
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
         }
 
-        .legal-section a {
-            color: var(--primary-light);
+        ul {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .contact {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        a {
+            color: #6C5CE7;
             text-decoration: none;
-            font-weight: 500;
         }
 
-        [data-theme="light"] .legal-section a {
-            color: var(--primary);
-        }
-
-        .legal-section a:hover {
+        a:hover {
             text-decoration: underline;
         }
 
-        code {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.86em;
-            background: var(--code-bg);
-            padding: 2px 7px;
-            border-radius: 6px;
-            color: var(--primary-light);
+        .highlight {
+            background: #f0edff;
+            padding: 15px 20px;
+            border-left: 4px solid #6C5CE7;
+            border-radius: 4px;
+            margin: 15px 0;
         }
 
-        [data-theme="light"] code {
-            color: var(--primary-dark);
-        }
-
-        /* Callout Banners */
-        .callout {
-            border-radius: 12px;
-            padding: 16px 20px;
-            margin: 20px 0;
-            font-size: 0.93rem;
-            line-height: 1.65;
-        }
-
-        .callout.purple {
-            background: rgba(108, 92, 231, 0.08);
-            border-left: 4px solid var(--primary);
-            color: var(--text-main);
-        }
-
-        .callout.teal {
-            background: rgba(0, 206, 201, 0.08);
-            border-left: 4px solid var(--secondary);
-            color: var(--text-main);
-        }
-
-        .callout.green {
-            background: rgba(0, 184, 148, 0.08);
-            border-left: 4px solid var(--accent-success);
-            color: var(--text-main);
-        }
-
-        .callout.amber {
-            background: rgba(245, 158, 11, 0.08);
-            border-left: 4px solid var(--accent-warm);
-            color: var(--text-main);
-        }
-
-        .callout.red {
-            background: rgba(255, 107, 107, 0.08);
-            border-left: 4px solid var(--accent-error);
-            color: var(--text-main);
-        }
-
-        /* Table styles */
-        .table-responsive {
-            overflow-x: auto;
-            margin: 20px 0;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.9rem;
-            text-align: left;
-        }
-
-        th {
-            background: var(--bg-card-subtle);
-            color: var(--text-main);
-            font-weight: 700;
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            white-space: nowrap;
-        }
-
-        td {
-            padding: 12px 16px;
-            border-bottom: 1px solid var(--border-color);
-            color: var(--text-secondary);
-            vertical-align: top;
-        }
-
-        tr:last-child td {
-            border-bottom: none;
-        }
-
-        .badge-status {
-            display: inline-block;
-            padding: 3px 8px;
-            border-radius: 6px;
-            font-size: 0.74rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
-
-        .badge-status.local {
-            background: rgba(0, 184, 148, 0.15);
-            color: var(--accent-success);
-        }
-
-        .badge-status.cloud {
-            background: rgba(0, 206, 201, 0.15);
-            color: var(--secondary);
-        }
-
-        /* Contact Box */
-        .contact-box {
-            background: var(--bg-card-subtle);
-            border: 1px solid var(--border-color);
-            border-radius: 14px;
-            padding: 24px;
-            margin-top: 20px;
-        }
-
-        .contact-box h3 {
-            margin-top: 0;
-            font-size: 1.12rem;
-            margin-bottom: 12px;
-        }
-
-        .contact-item {
-            margin-bottom: 8px;
-            font-size: 0.94rem;
-            color: var(--text-secondary);
-        }
-
-        .contact-item:last-child {
+        .highlight p:last-child {
             margin-bottom: 0;
         }
 
-        /* Footer */
-        footer {
-            border-top: 1px solid var(--border-color);
-            background: var(--bg-card);
-            padding: 36px 24px;
-            margin-top: 60px;
-            transition: all 0.25s ease;
+        .warning {
+            background: #fff8e6;
+            padding: 15px 20px;
+            border-left: 4px solid #F59E0B;
+            border-radius: 4px;
+            margin: 15px 0;
         }
 
-        .footer-container {
-            max-width: 1160px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 24px;
+        .warning p:last-child {
+            margin-bottom: 0;
         }
 
-        .footer-brand {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
+        code {
+            background: #f0edff;
+            color: #5B4BCF;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.92em;
         }
 
-        .footer-logo {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: 1.12rem;
-        }
-
-        .footer-copy {
-            font-size: 0.82rem;
-            color: var(--text-muted);
-        }
-
-        .footer-links {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            list-style: none;
-            flex-wrap: wrap;
-        }
-
-        .footer-links a {
-            color: var(--text-secondary);
-            font-size: 0.88rem;
-            font-weight: 500;
-            text-decoration: none;
-            transition: color 0.18s ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--primary-light);
-        }
-
-        [data-theme="light"] .footer-links a:hover {
-            color: var(--primary);
-        }
-
-        /* Responsive */
-        @media (max-width: 960px) {
-            .layout-grid {
-                grid-template-columns: 1fr;
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
             }
 
-            .toc-wrapper {
-                display: none;
+            h1 {
+                font-size: 1.5em;
             }
 
-            .legal-content {
-                padding: 30px 22px;
-            }
-
-            .hero-banner {
-                margin-bottom: 32px;
-                padding: 32px 18px;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .nav-container {
-                padding: 12px 16px;
-            }
-
-            .page-wrapper {
-                padding: 24px 16px 60px;
-            }
-
-            .footer-container {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .highlights-grid {
-                grid-template-columns: 1fr;
+            h2 {
+                font-size: 1.2em;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="ambient-glow"></div>
-    <div class="ambient-glow-2"></div>
+    <div class="container">
+        <h1>Terms of Service</h1>
+        <p class="last-updated"><strong>Last updated:</strong> December 14, 2026</p>
 
-    <!-- HEADER / NAVIGATION -->
-    <header>
-        <div class="nav-container">
-            <a href="index.html" class="brand-link">
-                <div class="brand-icon">🧠</div>
-                <div class="brand-info">
-                    <span class="brand-name">FlashMind</span>
-                    <span class="brand-dev">KasumiLabs</span>
-                </div>
-            </a>
+        <p>This End-User License Agreement and Terms of Service ("Terms") is a legally binding agreement between you
+            ("User", "you", or "your") and KasumiLabs ("we", "us", or "our") governing your use of the
+            <strong>FlashMind</strong> mobile application (distributed on Google Play as <em>Flashcards: Learn
+                Vocabulary</em>, package ID <code>com.kasumi.flash_mind</code>, the "Application").</p>
 
-            <div class="nav-actions">
-                <a href="index.html" class="nav-link">
-                    ← Home
-                </a>
-                <a href="https://quangxyz.github.io/flash_mind_policy/" class="nav-link" target="_blank" rel="noopener">
-                    Privacy Policy
-                </a>
-                <a href="terms.html" class="nav-link active">
-                    Terms of Service
-                </a>
+        <p>By downloading, installing, accessing, or using the Application, you agree to be bound by these Terms and our
+            <a href="https://quangxyz.github.io/flash_mind_policy/" target="_blank">Privacy Policy</a>. <strong>IF YOU
+                DO NOT AGREE WITH THESE TERMS, PLEASE DO NOT ACCESS OR USE THE APPLICATION.</strong></p>
 
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
-                    <svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                    <svg id="moonIcon" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                </button>
-            </div>
-        </div>
-    </header>
-
-    <!-- PAGE BODY -->
-    <main class="page-wrapper">
-
-        <!-- HERO BANNER -->
-        <div class="hero-banner">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                End-User License Agreement &amp; Terms of Service
-            </div>
-            <h1 class="hero-title">Terms of Service for <span>FlashMind</span></h1>
-            <p class="hero-desc">
-                These Terms govern your installation and use of FlashMind — Smart Flashcard Learning App, including spaced repetition study tools, on-device OCR scanning, CSV imports, and optional Community Decks.
-            </p>
-            <div class="meta-chips">
-                <span class="meta-chip">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    <strong>Effective Date:</strong> December 14, 2026
-                </span>
-                <span class="meta-chip">•</span>
-                <span class="meta-chip">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-                    <strong>Publisher:</strong> KasumiLabs
-                </span>
-                <span class="meta-chip">•</span>
-                <span class="meta-chip">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                    <strong>Platform:</strong> Google Play Store (Android)
-                </span>
-            </div>
+        <div class="highlight">
+            <p><strong>Age Requirement:</strong> You must be at least 13 years old (or the minimum legal age in your
+                country) to use FlashMind. If you are under 18, you confirm that you have permission from a parent or
+                legal guardian to use the Application.</p>
         </div>
 
-        <!-- QUICK HIGHLIGHTS -->
-        <div class="highlights-grid">
-            <div class="highlight-card">
-                <div class="highlight-icon icon-purple">🧠</div>
-                <h4>Free &amp; Offline-First Learning</h4>
-                <p>Core flashcard creation, SM-2 spaced repetition, quizzes, streaks, and on-device OCR work offline with no account required.</p>
-            </div>
-            <div class="highlight-card">
-                <div class="highlight-icon icon-amber">📱</div>
-                <h4>Local-First Data Storage</h4>
-                <p>Your private decks, cards, and study progress stay on your device. Uninstalling or clearing app data permanently erases local decks.</p>
-            </div>
-            <div class="highlight-card">
-                <div class="highlight-icon icon-teal">🌐</div>
-                <h4>Safe Community Decks (UGC)</h4>
-                <p>Publishing decks is optional. Shared decks must respect copyright and community standards; inappropriate content can be reported in-app.</p>
-            </div>
-            <div class="highlight-card">
-                <div class="highlight-icon icon-green">🛡️</div>
-                <h4>Transparent Ad Support</h4>
-                <p>FlashMind is free and supported by Google AdMob with GDPR/UMP consent controls. Your private flashcards are never shared with ad networks.</p>
-            </div>
+        <h2>Description of Service</h2>
+        <p>FlashMind is an offline-first smart flashcard learning application powered by Spaced Repetition. The
+            Application provides the following features:</p>
+        <ul>
+            <li><strong>Spaced Repetition (SM-2):</strong> Adaptive review scheduling based on your recall ratings
+                (Forgot, Hard, Good, Easy).</li>
+            <li><strong>Multiple Study Modes:</strong> Classic Flip flashcards, multiple-choice Quiz Mode, and Browse
+                Mode.</li>
+            <li><strong>Deck &amp; Card Creation:</strong> Manual card entry, delimited text paste, and CSV file import.
+            </li>
+            <li><strong>On-Device OCR Scanning:</strong> Camera text recognition using Google ML Kit to turn printed
+                text from books, notes, or whiteboards into flashcards locally on your device.</li>
+            <li><strong>Progress &amp; Habit Tracking:</strong> Study analytics, accuracy charts, daily goals, streaks,
+                and local study reminder notifications.</li>
+            <li><strong>Optional Community Decks:</strong> Browse, download, and optionally publish flashcard decks
+                shared by other learners via Google Cloud Firestore.</li>
+            <li><strong>Multi-Language Support:</strong> Localized interface across 10+ languages.</li>
+        </ul>
+
+        <h2>License Grant</h2>
+        <p>Subject to your compliance with these Terms, KasumiLabs grants you a revocable, non-exclusive,
+            non-transferable, non-sublicensable, limited personal license to download, install, and use the Application
+            on mobile devices that you own or control, solely for your personal, non-commercial educational purposes.</p>
+
+        <p>You agree not to copy, modify, reverse engineer, decompile, disassemble, attempt to extract the source code
+            of, rent, lease, sublicense, or redistribute the Application or any part of it, except as expressly
+            permitted by applicable law.</p>
+
+        <h2>User Content and Flashcard Ownership</h2>
+        <p>You retain full ownership of all flashcards, decks, study notes, and CSV files ("User Content") that you
+            create or import into FlashMind.</p>
+
+        <p>You are solely responsible for your User Content and for ensuring that any text, CSV files, or study
+            materials you import, scan, or publish do not infringe upon third-party copyrights, trademarks, privacy
+            rights, or other legal rights.</p>
+
+        <h2>Community Decks (User-Generated Content Policy)</h2>
+        <p>FlashMind offers an optional <strong>Community Decks</strong> feature powered by Google Cloud Firestore that
+            allows users to share and discover flashcard decks.</p>
+
+        <h3>License for Published Decks</h3>
+        <p>Publishing a deck is completely optional. When you choose to publish a deck to Community Decks, you grant
+            KasumiLabs a worldwide, non-exclusive, royalty-free license to host, store, display, and allow other
+            FlashMind users to download that deck for personal study purposes. You may delete your published decks at
+            any time from within the Application.</p>
+
+        <h3>Prohibited Community Content</h3>
+        <p>To keep Community Decks safe and useful for learners of all ages, you agree NOT to publish decks containing:
+        </p>
+        <ul>
+            <li><strong>Profanity or Hate Speech:</strong> Swear words, harassment, bullying, discrimination, or
+                offensive language.</li>
+            <li><strong>Inappropriate or Adult (NSFW) Content:</strong> Sexually explicit material, graphic violence,
+                self-harm, or unsafe content.</li>
+            <li><strong>Spam, Ads, or Scams:</strong> Promotional links, phishing attempts, advertisements, gibberish,
+                or fake decks.</li>
+            <li><strong>Misleading or Low-Quality Spam:</strong> Intentionally false information or broken spam cards.
+            </li>
+            <li><strong>Copyright Infringement:</strong> Unauthorized copies of copyrighted textbooks, paid exam banks,
+                or proprietary study materials.</li>
+            <li><strong>Personal Information:</strong> Private personal data (phone numbers, addresses, passwords, or
+                identities) of yourself or any third party.</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>Reporting &amp; Moderation:</strong> Users can report any inappropriate Community Deck directly
+                inside the app and immediately hide it from their feed. KasumiLabs reserves the right, without prior
+                notice, to remove any published deck that violates these Terms and to restrict offending devices from
+                publishing content.</p>
         </div>
 
-        <!-- MAIN LAYOUT -->
-        <div class="layout-grid">
-            <!-- TOC SIDEBAR -->
-            <aside class="toc-wrapper">
-                <div class="toc-title">Terms Navigation</div>
-                <ul class="toc-list">
-                    <li class="toc-item"><a href="#section-1">1. Acceptance of Terms</a></li>
-                    <li class="toc-item"><a href="#section-2">2. Description of Service</a></li>
-                    <li class="toc-item"><a href="#section-3">3. License Grant</a></li>
-                    <li class="toc-item"><a href="#section-4">4. User Content &amp; Ownership</a></li>
-                    <li class="toc-item"><a href="#section-5">5. Community Decks (UGC)</a></li>
-                    <li class="toc-item"><a href="#section-6">6. OCR Scanning &amp; CSV Import</a></li>
-                    <li class="toc-item"><a href="#section-7">7. Local Storage &amp; Data Loss</a></li>
-                    <li class="toc-item"><a href="#section-8">8. Ads &amp; Third-Party Services</a></li>
-                    <li class="toc-item"><a href="#section-9">9. Prohibited Conduct</a></li>
-                    <li class="toc-item"><a href="#section-10">10. Software Intellectual Property</a></li>
-                    <li class="toc-item"><a href="#section-11">11. Disclaimers &amp; Warranties</a></li>
-                    <li class="toc-item"><a href="#section-12">12. Limitation of Liability</a></li>
-                    <li class="toc-item"><a href="#section-13">13. Indemnification</a></li>
-                    <li class="toc-item"><a href="#section-14">14. Changes to Terms</a></li>
-                    <li class="toc-item"><a href="#section-15">15. Governing Law</a></li>
-                    <li class="toc-item"><a href="#section-16">16. Contact Information</a></li>
-                </ul>
-            </aside>
+        <h2>On-Device OCR Scanning and CSV Import</h2>
+        <p>FlashMind provides optional camera OCR scanning (via on-device Google ML Kit) and CSV import tools:</p>
+        <ul>
+            <li><strong>Local Processing:</strong> Camera images and scanned text are processed locally on your device
+                and are not uploaded to KasumiLabs servers.</li>
+            <li><strong>Accuracy Disclaimer:</strong> Automated OCR and text-splitting tools may occasionally misread
+                handwriting, layouts, or special characters. You are responsible for reviewing your generated
+                flashcards.</li>
+            <li><strong>Lawful Source Material:</strong> You confirm that you have the right to scan, photograph, or
+                import any printed materials or CSV files you use with FlashMind.</li>
+        </ul>
 
-            <!-- LEGAL ARTICLES -->
-            <div class="legal-content">
-
-                <!-- SECTION 1 -->
-                <section class="legal-section" id="section-1">
-                    <h2><span class="section-num">1</span> Acceptance of Terms &amp; EULA</h2>
-                    <p>
-                        This End-User License Agreement and Terms of Service ("<strong>Agreement</strong>" or "<strong>Terms</strong>") is a legally binding contract between you ("<strong>User</strong>", "<strong>you</strong>", or "<strong>your</strong>") and <strong>KasumiLabs</strong> ("<strong>KasumiLabs</strong>", "<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>"), the developer and publisher of <strong>FlashMind</strong> (distributed on Google Play as <em>Flashcards: Learn Vocabulary</em>, package ID <code>com.kasumi.flash_mind</code>, the "<strong>Application</strong>" or "<strong>FlashMind</strong>").
-                    </p>
-                    <p>
-                        By downloading, installing, accessing, or using FlashMind on any device, you confirm that you have read, understood, and agreed to be bound by these Terms and our <a href="https://quangxyz.github.io/flash_mind_policy/" target="_blank" rel="noopener">Privacy Policy</a>. If you do not agree to these Terms, you must immediately uninstall and discontinue using the Application.
-                    </p>
-                    <div class="callout purple">
-                        <strong>Age Requirement:</strong> You must be at least 13 years of age (or the minimum legal age required in your jurisdiction) to use FlashMind. If you are under 18, you confirm that you have permission from a parent or legal guardian to use the Application and accept these Terms.
-                    </div>
-                </section>
-
-                <!-- SECTION 2 -->
-                <section class="legal-section" id="section-2">
-                    <h2><span class="section-num">2</span> Description of Service</h2>
-                    <p>
-                        FlashMind is an offline-first mobile flashcard and vocabulary learning application designed to help users study efficiently using Spaced Repetition. FlashMind provides the following features:
-                    </p>
-                    <ul>
-                        <li><strong>Spaced Repetition (SM-2):</strong> Intelligent scheduling that adapts review intervals based on your recall performance (Forgot, Hard, Good, Easy).</li>
-                        <li><strong>Multiple Study Modes:</strong> Classic Flip flashcards, multiple-choice Quiz Mode, and quick Browse Mode.</li>
-                        <li><strong>Deck &amp; Card Creation:</strong> Create custom decks manually, paste formatted text pairs, or import flashcards from CSV files.</li>
-                        <li><strong>On-Device OCR Scanning:</strong> Capture printed text from books, notes, or whiteboards using your device camera and Google ML Kit to generate flashcards locally.</li>
-                        <li><strong>Progress &amp; Habit Tracking:</strong> Study analytics, accuracy trends, daily goals, streaks, and optional local reminder notifications.</li>
-                        <li><strong>Optional Community Decks:</strong> Browse, download, and optionally publish flashcard decks shared by other learners via Google Cloud Firestore.</li>
-                        <li><strong>Multi-Language Support:</strong> Full interface localization across 10+ languages.</li>
-                    </ul>
-                </section>
-
-                <!-- SECTION 3 -->
-                <section class="legal-section" id="section-3">
-                    <h2><span class="section-num">3</span> License Grant</h2>
-                    <p>
-                        Subject to your compliance with these Terms, KasumiLabs grants you a revocable, non-exclusive, non-transferable, non-sublicensable, limited personal license to download, install, and run FlashMind on mobile devices that you own or control, solely for your personal, non-commercial educational and study purposes.
-                    </p>
-                    <p>
-                        You agree not to copy, modify, reverse engineer, decompile, disassemble, attempt to extract the source code of, rent, lease, sublicense, or redistribute FlashMind or any part thereof, except to the extent expressly permitted by applicable law.
-                    </p>
-                </section>
-
-                <!-- SECTION 4 -->
-                <section class="legal-section" id="section-4">
-                    <h2><span class="section-num">4</span> User Content &amp; Flashcard Ownership</h2>
-                    <p>
-                        You retain full ownership of all original flashcards, study notes, deck names, descriptions, and CSV files ("<strong>User Content</strong>") that you create or import into FlashMind.
-                    </p>
-                    <div class="table-responsive">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Content Type</th>
-                                    <th>Storage Location</th>
-                                    <th>Visibility</th>
-                                    <th>Your Control</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td><strong>Private Decks &amp; Study Stats</strong></td>
-                                    <td><span class="badge-status local">On-Device Only</span></td>
-                                    <td>Private to your device</td>
-                                    <td>Edit or delete anytime in-app</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>OCR Scanned Images</strong></td>
-                                    <td><span class="badge-status local">On-Device Only</span></td>
-                                    <td>Never uploaded to servers</td>
-                                    <td>Processed locally via ML Kit</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>Published Community Decks</strong></td>
-                                    <td><span class="badge-status cloud">Cloud Firestore</span></td>
-                                    <td>Public to FlashMind users</td>
-                                    <td>Optional; delete anytime in-app</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                    <p>
-                        You are solely responsible for your User Content and for ensuring that any text, CSV files, or study materials you import, scan, or publish do not infringe upon third-party copyrights, trademarks, privacy rights, or other legal rights.
-                    </p>
-                </section>
-
-                <!-- SECTION 5 -->
-                <section class="legal-section" id="section-5">
-                    <h2><span class="section-num">5</span> Community Decks &amp; User-Generated Content (UGC) Policy</h2>
-                    <p>
-                        FlashMind includes an optional <strong>Community Decks</strong> feature powered by Google Cloud Firestore that allows users to share flashcard decks publicly and download decks created by others.
-                    </p>
-
-                    <h3>A. License for Published Decks</h3>
-                    <p>
-                        Publishing a deck is completely optional. When you choose to publish a deck to Community Decks, you grant KasumiLabs a worldwide, non-exclusive, royalty-free license to host, store, display, and distribute that deck to other FlashMind users for personal study purposes. You may remove your published deck at any time from within the Application.
-                    </p>
-
-                    <h3>B. Prohibited Community Content</h3>
-                    <p>
-                        To keep Community Decks safe and helpful for learners of all ages, you strictly agree NOT to publish decks containing:
-                    </p>
-                    <ul>
-                        <li><strong>Profanity or Hate Speech:</strong> Swear words, harassment, bullying, discrimination, or abusive language.</li>
-                        <li><strong>Inappropriate or Adult (NSFW) Content:</strong> Sexually explicit material, graphic violence, self-harm, or content unsafe for general learners.</li>
-                        <li><strong>Spam, Ads, or Scams:</strong> Promotional links, phishing attempts, advertisements, gibberish, or fake decks.</li>
-                        <li><strong>Intentionally Misleading or Broken Content:</strong> Maliciously false information or corrupted spam cards.</li>
-                        <li><strong>Copyright Infringement:</strong> Unauthorized copies of copyrighted textbooks, paid exam banks, or proprietary study materials without permission.</li>
-                        <li><strong>Personal Information:</strong> Private personal data (such as phone numbers, home addresses, passwords, or private identities) of yourself or any third party.</li>
-                    </ul>
-
-                    <h3>C. Reporting &amp; Content Moderation</h3>
-                    <div class="callout teal">
-                        <strong>In-App Reporting:</strong> Users can report any inappropriate Community Deck directly inside FlashMind (and immediately hide it from their feed). KasumiLabs reserves the right, at its sole discretion and without prior notice, to review, hide, or permanently remove any published deck that violates these Terms, and to restrict offending devices from publishing further content.
-                    </div>
-                </section>
-
-                <!-- SECTION 6 -->
-                <section class="legal-section" id="section-6">
-                    <h2><span class="section-num">6</span> On-Device OCR Scanning &amp; CSV Import</h2>
-                    <p>
-                        FlashMind provides optional camera OCR scanning (using <strong>Google ML Kit</strong> on-device) and CSV file import tools to help you build flashcards faster:
-                    </p>
-                    <ul>
-                        <li><strong>Local Processing:</strong> Camera images and scanned text are processed locally on your device and are not transmitted to KasumiLabs servers.</li>
-                        <li><strong>Accuracy Disclaimer:</strong> Automated text recognition (OCR) and delimiter-based text splitting may occasionally misread handwriting, complex layouts, or special characters. You are responsible for reviewing and verifying generated flashcards.</li>
-                        <li><strong>Lawful Source Material:</strong> You represent that you have the right to scan, photograph, or import any printed material or CSV files you use with FlashMind.</li>
-                    </ul>
-                </section>
-
-                <!-- SECTION 7 -->
-                <section class="legal-section" id="section-7">
-                    <h2><span class="section-num">7</span> Local-First Data Storage &amp; Data Loss Warning</h2>
-                    <div class="callout amber">
-                        <strong>IMPORTANT — No Cloud Backup for Private Data:</strong><br>
-                        FlashMind is designed with privacy at its core and does not require account registration. All private flashcards, decks, study progress, spaced repetition schedules, and streaks are stored <strong>locally on your device</strong>. If you uninstall FlashMind, clear the application's storage/data, lose your device, or perform a factory reset, your local data will be <strong>permanently erased</strong>. KasumiLabs cannot access, back up, or recover lost local data.
-                    </div>
-                    <p>
-                        You are solely responsible for maintaining your own backups of important study materials (such as keeping original CSV source files).
-                    </p>
-                </section>
-
-                <!-- SECTION 8 -->
-                <section class="legal-section" id="section-8">
-                    <h2><span class="section-num">8</span> Advertising &amp; Third-Party Services</h2>
-                    <p>
-                        FlashMind is provided free of charge and is supported by advertisements served through <strong>Google AdMob</strong>. By using the Application, you agree that advertisements may be displayed during your use of the app.
-                    </p>
-                    <ul>
-                        <li><strong>Consent Controls (GDPR / UMP):</strong> Where required by law (including in the EEA and UK), FlashMind uses Google's User Messaging Platform (UMP) to request your advertising consent preferences.</li>
-                        <li><strong>Privacy Boundary:</strong> Your private flashcards, decks, and study content are never shared with ad networks.</li>
-                        <li><strong>Third-Party Infrastructure:</strong> FlashMind relies on third-party services including Google Play Services, Google AdMob, Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Google Cloud Firestore, and Google ML Kit. Your use of those services is also subject to Google's applicable terms and privacy policies.</li>
-                    </ul>
-                </section>
-
-                <!-- SECTION 9 -->
-                <section class="legal-section" id="section-9">
-                    <h2><span class="section-num">9</span> Prohibited Conduct &amp; Acceptable Use</h2>
-                    <p>
-                        When using FlashMind, you agree NOT to:
-                    </p>
-                    <ul>
-                        <li>Use bots, scrapers, or automated scripts to flood, scrape, or abuse Community Decks or backend Firebase/Firestore resources.</li>
-                        <li>Attempt to bypass, disable, tamper with, or manipulate advertisements, app integrity checks, or security protections.</li>
-                        <li>Use the Application for any illegal, fraudulent, or harmful purpose, or to distribute malware, phishing links, or abusive content.</li>
-                        <li>Interfere with or disrupt the operation of FlashMind or the experience of other users.</li>
-                    </ul>
-                    <div class="callout red">
-                        Violation of these rules may result in immediate termination of your license to use FlashMind, removal of your published Community Decks, and device-level restriction from online features.
-                    </div>
-                </section>
-
-                <!-- SECTION 10 -->
-                <section class="legal-section" id="section-10">
-                    <h2><span class="section-num">10</span> Software Intellectual Property</h2>
-                    <p>
-                        The FlashMind name, logo, icons, graphic assets, UI designs, animations, illustrations, codebase, and documentation are the exclusive intellectual property of <strong>KasumiLabs</strong> and are protected by applicable copyright, trademark, and intellectual property laws. Nothing in these Terms transfers any ownership or title in the Application to you.
-                    </p>
-                </section>
-
-                <!-- SECTION 11 -->
-                <section class="legal-section" id="section-11">
-                    <h2><span class="section-num">11</span> Educational Disclaimer &amp; Disclaimer of Warranties</h2>
-                    <p>
-                        TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, FLASHMIND, ITS SPACED REPETITION SCHEDULER, OCR SCANNING, AND COMMUNITY DECKS ARE PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED.
-                    </p>
-                    <p>
-                        KASUMILABS EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND ACCURACY. WE DO NOT GUARANTEE SPECIFIC ACADEMIC, EXAM, OR LANGUAGE-LEARNING OUTCOMES, NOR DO WE VERIFY OR ENDORSE THE FACTUAL ACCURACY OF COMMUNITY DECKS PUBLISHED BY OTHER USERS. WE DO NOT GUARANTEE THAT THE APPLICATION WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF DATA LOSS.
-                    </p>
-                </section>
-
-                <!-- SECTION 12 -->
-                <section class="legal-section" id="section-12">
-                    <h2><span class="section-num">12</span> Limitation of Liability</h2>
-                    <p>
-                        TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL KASUMILABS, ITS DEVELOPERS, AFFILIATES, OR PARTNERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES — INCLUDING LOSS OF STUDY DATA, LOSS OF FLASHCARDS, MISSED NOTIFICATIONS, DEVICE MALFUNCTION, OR LOSS OF PROFITS — ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE FLASHMIND.
-                    </p>
-                    <p>
-                        IN ALL CASES, KASUMILABS' TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THESE TERMS OR YOUR USE OF THE APPLICATION SHALL NOT EXCEED FIFTY U.S. DOLLARS ($50.00 USD) OR THE AMOUNT YOU ACTUALLY PAID TO KASUMILABS FOR THE APPLICATION IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, WHICHEVER IS LESS.
-                    </p>
-                </section>
-
-                <!-- SECTION 13 -->
-                <section class="legal-section" id="section-13">
-                    <h2><span class="section-num">13</span> Indemnification</h2>
-                    <p>
-                        You agree to defend, indemnify, and hold harmless KasumiLabs, its developers, and affiliates from and against any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or related to: (a) your breach of these Terms; (b) any User Content or Community Deck you create, import, scan, or publish; or (c) your violation of any third-party intellectual property, privacy, or other rights.
-                    </p>
-                </section>
-
-                <!-- SECTION 14 -->
-                <section class="legal-section" id="section-14">
-                    <h2><span class="section-num">14</span> Modifications to Terms &amp; Updates</h2>
-                    <p>
-                        We reserve the right to update or modify these Terms at any time to reflect new features, legal requirements, or operational changes. When we make changes, we will update the "Effective Date" at the top of this page. Your continued use of FlashMind after revised Terms are posted constitutes your acceptance of the updated Terms.
-                    </p>
-                </section>
-
-                <!-- SECTION 15 -->
-                <section class="legal-section" id="section-15">
-                    <h2><span class="section-num">15</span> Governing Law &amp; Dispute Resolution</h2>
-                    <p>
-                        These Terms and any dispute arising out of or relating to your use of FlashMind shall be governed by and construed in accordance with the laws of <strong>Vietnam</strong>, without regard to conflict-of-law principles. Any legal action or proceeding arising under these Terms shall be brought exclusively before the competent courts located in Vietnam.
-                    </p>
-                </section>
-
-                <!-- SECTION 16 -->
-                <section class="legal-section" id="section-16">
-                    <h2><span class="section-num">16</span> Contact &amp; Support Information</h2>
-                    <p>
-                        If you have questions, feedback, copyright takedown requests (DMCA / UGC reports), or legal inquiries regarding these Terms of Service or FlashMind, please contact us:
-                    </p>
-                    <div class="contact-box">
-                        <h3>KasumiLabs Legal &amp; Support</h3>
-                        <div class="contact-item"><strong>Developer:</strong> KasumiLabs</div>
-                        <div class="contact-item"><strong>Application:</strong> FlashMind — Smart Flashcard Learning App</div>
-                        <div class="contact-item"><strong>Package ID:</strong> <code>com.kasumi.flash_mind</code></div>
-                        <div class="contact-item"><strong>Email:</strong> <a href="mailto:quang.kasumi@gmail.com">quang.kasumi@gmail.com</a></div>
-                        <div class="contact-item"><strong>Privacy Policy:</strong> <a href="https://quangxyz.github.io/flash_mind_policy/" target="_blank" rel="noopener">https://quangxyz.github.io/flash_mind_policy/</a></div>
-                        <div class="contact-item"><strong>Google Play:</strong> <a href="https://play.google.com/store/apps/details?id=com.kasumi.flash_mind" target="_blank" rel="noopener">FlashMind on Google Play</a></div>
-                    </div>
-                </section>
-
-            </div>
+        <h2>Local-First Data Storage and Data Loss</h2>
+        <div class="warning">
+            <p><strong>Important — No Cloud Backup for Private Data:</strong> FlashMind does not require an account. All
+                private flashcards, decks, study progress, spaced repetition schedules, and streaks are stored
+                <strong>locally on your device only</strong>. Uninstalling the app, clearing app storage/data, losing
+                your device, or performing a factory reset will permanently delete your local data. KasumiLabs cannot
+                access, back up, or recover lost local data.</p>
         </div>
+        <p>You are solely responsible for keeping backups of any important study materials (such as original CSV files).
+        </p>
 
-    </main>
+        <h2>Advertising and Third-Party Services</h2>
+        <p>FlashMind is provided free of charge and is supported by advertisements served by <strong>Google
+                AdMob</strong>. By using the Application, you agree that advertisements may be displayed during use.</p>
+        <ul>
+            <li><strong>GDPR / UMP Consent:</strong> Where required by law (including in the EEA and UK), FlashMind uses
+                Google's User Messaging Platform (UMP) to request your advertising consent preferences.</li>
+            <li><strong>Privacy Boundary:</strong> Your private flashcards, decks, and study content are never shared
+                with ad networks.</li>
+            <li><strong>Third-Party Infrastructure:</strong> The Application uses third-party services including Google
+                Play Services, Google AdMob, Firebase Analytics, Firebase Crashlytics, Firebase Remote Config, Cloud
+                Firestore, and Google ML Kit. Your use of those services is also subject to Google's applicable terms
+                and privacy policies.</li>
+        </ul>
 
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-container">
-            <div class="footer-brand">
-                <div class="footer-logo">
-                    <span>🧠</span>
-                    <span>FlashMind</span>
-                </div>
-                <div class="footer-copy">
-                    &copy; 2026 FlashMind by KasumiLabs. All rights reserved.
-                </div>
-            </div>
+        <h2>Prohibited Conduct</h2>
+        <p>When using FlashMind, you agree NOT to:</p>
+        <ul>
+            <li>Use bots, scrapers, or automated scripts to flood, scrape, or abuse Community Decks or Firebase
+                services.</li>
+            <li>Bypass, disable, tamper with, or manipulate advertisements, security checks, or app functionality.</li>
+            <li>Use the Application for any unlawful, fraudulent, or harmful purpose, or to distribute malware or
+                abusive content.</li>
+            <li>Interfere with or disrupt the operation of the Application or the experience of other users.</li>
+        </ul>
 
-            <ul class="footer-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="https://quangxyz.github.io/flash_mind_policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
-                <li><a href="terms.html">Terms of Service</a></li>
-                <li><a href="mailto:quang.kasumi@gmail.com">Contact Support</a></li>
-            </ul>
+        <h2>Intellectual Property</h2>
+        <p>The FlashMind name, logo, icons, graphics, UI designs, animations, codebase, and documentation are the
+            exclusive intellectual property of KasumiLabs and are protected by applicable copyright, trademark, and
+            intellectual property laws. Nothing in these Terms transfers any ownership or title in the Application to
+            you.</p>
+
+        <h2>Disclaimer of Warranties</h2>
+        <p>TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE APPLICATION, SPACED REPETITION SCHEDULER, OCR
+            SCANNING, AND COMMUNITY DECKS ARE PROVIDED ON AN <strong>"AS IS"</strong> AND <strong>"AS
+                AVAILABLE"</strong> BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED.</p>
+
+        <p>KASUMILABS DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+            NON-INFRINGEMENT, AND ACCURACY. WE DO NOT GUARANTEE SPECIFIC ACADEMIC, EXAM, OR LEARNING OUTCOMES, NOR DO WE
+            VERIFY OR ENDORSE THE ACCURACY OF COMMUNITY DECKS PUBLISHED BY OTHER USERS. WE DO NOT GUARANTEE THAT THE
+            APPLICATION WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF DATA LOSS.</p>
+
+        <h2>Limitation of Liability</h2>
+        <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL KASUMILABS, ITS DEVELOPERS, AFFILIATES, OR
+            PARTNERS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING LOSS
+            OF STUDY DATA, LOSS OF FLASHCARDS, MISSED NOTIFICATIONS, DEVICE MALFUNCTION, OR LOSS OF PROFITS) ARISING OUT
+            OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE APPLICATION.</p>
+
+        <p>IN ALL CASES, KASUMILABS' TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATING TO THESE TERMS OR YOUR USE OF
+            THE APPLICATION SHALL NOT EXCEED FIFTY U.S. DOLLARS ($50.00 USD) OR THE AMOUNT YOU ACTUALLY PAID TO
+            KASUMILABS FOR THE APPLICATION IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, WHICHEVER IS LESS.</p>
+
+        <h2>Indemnification</h2>
+        <p>You agree to defend, indemnify, and hold harmless KasumiLabs, its developers, and affiliates from and against
+            any claims, liabilities, damages, losses, and expenses (including reasonable legal fees) arising out of or
+            related to: (a) your breach of these Terms; (b) any User Content or Community Deck you create, import, scan,
+            or publish; or (c) your violation of any third-party intellectual property, privacy, or other rights.</p>
+
+        <h2>Changes to These Terms</h2>
+        <p>We may update these Terms of Service from time to time. You are advised to review this page periodically for
+            any changes. We will notify you of any changes by posting the updated Terms on this page and updating the
+            "Last updated" date. Continued use of the Application after changes are posted constitutes your acceptance
+            of the revised Terms.</p>
+
+        <h2>Governing Law</h2>
+        <p>These Terms and any disputes arising out of or related to your use of FlashMind shall be governed by and
+            construed in accordance with the laws of <strong>Vietnam</strong>, without regard to conflict-of-law
+            principles. Any legal action or proceeding arising under these Terms shall be brought exclusively before the
+            competent courts located in Vietnam.</p>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, feedback, copyright concerns, or legal inquiries regarding these Terms of
+                Service, please contact us:</p>
+            <p><strong>Developer:</strong> KasumiLabs</p>
+            <p><strong>Application:</strong> FlashMind — Smart Flashcard Learning App (<code>com.kasumi.flash_mind</code>)</p>
+            <p><strong>Email:</strong> <a href="mailto:quang.kasumi@gmail.com">quang.kasumi@gmail.com</a></p>
+            <p><strong>Privacy Policy:</strong> <a href="https://quangxyz.github.io/flash_mind_policy/"
+                    target="_blank">https://quangxyz.github.io/flash_mind_policy/</a></p>
         </div>
-    </footer>
-
-    <!-- THEME TOGGLE LOGIC -->
-    <script>
-        (function () {
-            const toggle = document.getElementById('themeToggle');
-            const sunIcon = document.getElementById('sunIcon');
-            const moonIcon = document.getElementById('moonIcon');
-
-            function setTheme(theme) {
-                document.documentElement.setAttribute('data-theme', theme);
-                localStorage.setItem('flashmind_theme', theme);
-                if (theme === 'dark') {
-                    sunIcon.style.display = 'block';
-                    moonIcon.style.display = 'none';
-                } else {
-                    sunIcon.style.display = 'none';
-                    moonIcon.style.display = 'block';
-                }
-            }
-
-            const savedTheme = localStorage.getItem('flashmind_theme');
-            if (savedTheme) {
-                setTheme(savedTheme);
-            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-                setTheme('light');
-            } else {
-                setTheme('dark');
-            }
-
-            toggle.addEventListener('click', () => {
-                const current = document.documentElement.getAttribute('data-theme');
-                setTheme(current === 'dark' ? 'light' : 'dark');
-            });
-        })();
-    </script>
+    </div>
 </body>
 
 </html>
